@@ -1,13 +1,13 @@
 {
-    "version": "263.8311.30",
+    "version": "263.9005.22",
     "description": "Early Access Program for IntelliJ IDEA Ultimate Edition",
     "homepage": "https://www.jetbrains.com/idea/",
     "license": {
         "identifier": "Shareware",
         "url": "https://www.jetbrains.com/legal/agreements/user_eap.html"
     },
-    "url": "https://download.jetbrains.com/idea/ideaIU-263.8311.30.win.zip",
-    "hash": "24dbdc7239585e4621cadf31b2142b90c6a715a5ac9a0ffade0680798d558f42",
+    "url": "https://download.jetbrains.com/idea/ideaIU-263.9005.22.win.zip",
+    "hash": "e148510a8d8f60e1771225f5d69e4c932c596042ac1304fb845f617800af7939",
     "architecture": {
         "64bit": {
             "bin": "bin\\idea64.exe",
