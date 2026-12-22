@@ -1,5 +1,5 @@
 {
-    "version": "9.2.1563",
+    "version": "9.2.1569",
     "description": "A highly configurable text editor for efficiently creating and changing any kind of text.",
     "homepage": "https://www.vim.org",
     "license": "Vim",
@@ -10,24 +10,24 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1563/gvim_9.2.1563_x64.zip",
+                "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1569/gvim_9.2.1569_x64.zip",
                 "https://raw.githubusercontent.com/ScoopInstaller/Main/master/scripts/vim/install-context.reg",
                 "https://raw.githubusercontent.com/ScoopInstaller/Main/master/scripts/vim/uninstall-context.reg"
             ],
             "hash": [
-                "f6b8995e9ef6a44f9283794d9307baaff17b0d3103ec0f4a4149661278b90e6d",
+                "37b1cefbd357a3b0551bd69eccedb543a9b90d67a4c1463a9cfde3a896fabbca",
                 "16a29881837047d783e8556506c73bbb292bdfefe042d77564d3c166d92b9d98",
                 "49225d3470bf4b397d3cab865eddca6e47610be356f812588588c2661a11557e"
             ]
         },
         "32bit": {
             "url": [
-                "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1563/gvim_9.2.1563_x86.zip",
+                "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1569/gvim_9.2.1569_x86.zip",
                 "https://raw.githubusercontent.com/ScoopInstaller/Main/master/scripts/vim/install-context.reg",
                 "https://raw.githubusercontent.com/ScoopInstaller/Main/master/scripts/vim/uninstall-context.reg"
             ],
             "hash": [
-                "51379bd0ff81847156ce0db02d79885753a74e15eeab9a3bdb785b082ff3a2d4",
+                "35bfc7bcea93e21d201ed6a8dc8006daeabb2e956b5bbe676648a4ab380e83f5",
                 "16a29881837047d783e8556506c73bbb292bdfefe042d77564d3c166d92b9d98",
                 "49225d3470bf4b397d3cab865eddca6e47610be356f812588588c2661a11557e"
             ]
